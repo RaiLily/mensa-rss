@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 受付中": {
-   "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 受付中",
+  "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～": {
+   "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "xR LIVE REVIVAL 6件受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
+   "pubDate": "Sun, 29 Nov 2026 16:59:00 +0900",
+   "guid": "dd4df888890840da0c9869cd9f230eed9d4ae087"
+  },
   {
    "title": "【新着】ゼロキョリコネクト No.4 ～インディーゲーム編～ Supported by xeen",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "283 Production LIVE Performance noctchill",
    "pubDate": "Tue, 13 Oct 2026 01:10:27 +0900",
    "guid": "27642a018bd9b73833c141b37dddb9a4a9db4d91"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN",
-   "pubDate": "Tue, 13 Oct 2026 01:10:27 +0900",
-   "guid": "4600f4c41d79b9fe19c6d9dfd562ed4ec6b7a357"
   }
  ],
  "heartbeat": "2026-11"
