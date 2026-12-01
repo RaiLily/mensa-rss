@@ -45,8 +45,8 @@
    "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE": {
-   "text": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
+  "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中": {
+   "text": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "ATHOME xR LIVE Apple of my アイ 受付中": {
@@ -95,6 +95,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
+   "pubDate": "Tue, 01 Dec 2026 15:10:26 +0900",
+   "guid": "3178879c9d0fedbf82c2df9bee5eca21f876e594"
+  },
   {
    "title": "【新着】ATHOME xR LIVE Apple of my アイ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -437,14 +444,7 @@
    "description": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
    "pubDate": "Sun, 18 Oct 2026 00:58:25 +0900",
    "guid": "1d137c15190922f24ec90ef1028176f51ea47b04"
-  },
-  {
-   "title": "【新着】ゼロキョリコネクト No.3 ～陰キャラブコメ編～ Supported by xeen 受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "ゼロキョリコネクト No.3 ～陰キャラブコメ編～ Supported by xeen 受付中",
-   "pubDate": "Wed, 14 Oct 2026 14:28:17 +0900",
-   "guid": "a8cdd792c4865f977bb5489be52ccca67f8ad464"
   }
  ],
- "heartbeat": "2026-11"
+ "heartbeat": "2026-12"
 }
