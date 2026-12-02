@@ -69,8 +69,12 @@
    "text": "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "283 Production LIVE Performance noctchill 2件受付中": {
-   "text": "283 Production LIVE Performance noctchill 2件受付中",
+  "283 Production LIVE Performance noctchill": {
+   "text": "283 Production LIVE Performance noctchill",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
+  "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中": {
+   "text": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN": {
@@ -95,6 +99,20 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】283 Production LIVE Performance noctchill",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "283 Production LIVE Performance noctchill",
+   "pubDate": "Wed, 02 Dec 2026 12:39:19 +0900",
+   "guid": "4d06bba6f83f1520d391b00a228609dbe65cbf37"
+  },
+  {
+   "title": "【新着】Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中",
+   "pubDate": "Wed, 02 Dec 2026 12:39:19 +0900",
+   "guid": "28b61a3a28077593837324a95e25e5829838f755"
+  },
   {
    "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -430,20 +448,6 @@
    "description": "ATHOME xR LIVE Apple of my アイ",
    "pubDate": "Mon, 19 Oct 2026 01:09:27 +0900",
    "guid": "8b339bc3702fa93798d7c26ffc22387766ad2d11"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-",
-   "pubDate": "Mon, 19 Oct 2026 01:09:27 +0900",
-   "guid": "146b43f1a9549ede8957f069ef220540bfab23ba"
-  },
-  {
-   "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
-   "pubDate": "Sun, 18 Oct 2026 00:58:25 +0900",
-   "guid": "1d137c15190922f24ec90ef1028176f51ea47b04"
   }
  ],
  "heartbeat": "2026-12"
