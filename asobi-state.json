@@ -33,8 +33,8 @@
    "text": "xR LIVE REVIVAL 6件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "shiny, the first REFRAC7IONS \" Still blue \"": {
-   "text": "shiny, the first REFRAC7IONS \" Still blue \"",
+  "shiny, the first REFRAC7IONS \" Still blue \" 受付中": {
+   "text": "shiny, the first REFRAC7IONS \" Still blue \" 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 3件受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \" 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "shiny, the first REFRAC7IONS \" Still blue \" 受付中",
+   "pubDate": "Fri, 04 Dec 2026 13:50:58 +0900",
+   "guid": "b65df18c0620d16e0c1dfe152fcecf9ae35a79fa"
+  },
   {
    "title": "【新着】283 Production LIVE Performance noctchill",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
    "pubDate": "Tue, 20 Oct 2026 05:44:06 +0900",
    "guid": "3518ddff12f92df1bb0b044fe29f62af9a6836f3"
-  },
-  {
-   "title": "【新着】ATHOME xR LIVE Apple of my アイ",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "ATHOME xR LIVE Apple of my アイ",
-   "pubDate": "Mon, 19 Oct 2026 01:09:27 +0900",
-   "guid": "8b339bc3702fa93798d7c26ffc22387766ad2d11"
   }
  ],
  "heartbeat": "2026-12"
