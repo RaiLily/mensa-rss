@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "xR LIVE REVIVAL 6件受付中": {
-   "text": "xR LIVE REVIVAL 6件受付中",
+  "xR LIVE REVIVAL 5件受付中": {
+   "text": "xR LIVE REVIVAL 5件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】xR LIVE REVIVAL 5件受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "xR LIVE REVIVAL 5件受付中",
+   "pubDate": "Sun, 06 Dec 2026 03:26:20 +0900",
+   "guid": "94bf2943b9fb3ff49607cb98fdfcbbd29dc7260e"
+  },
   {
    "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \" 3件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "モード: text\n【重要】10月21日（水）緊急メンテナンスによるサービス停止のお知らせ / 平素はASOBI STOREをご利用いただき誠にありがとうございます。 / ASOBI STOREの緊急メンテナンスに伴い、下記の日程において一部サービスの停止を実施いたします。 / 【サービス停止日程】 / 2026年10月21日（水）20:00 ～ 未定 / ASOBI STOREの緊急メンテナンスに伴い、以下のサービスをご利用いただけません。 / 【対象となるサービス】 / ASOBI マイページ 「https://asobistore.jp/」 / ASOBI STORE(グッズ) 「https://shop.asobistore.jp/」 / ASOBI CHANNEL 「https://asobichannel.asobistore.jp/」 / ASOBI STAGE 「https://asobistage.asobistore.jp/」 / ASOBI STORY 「https://asobistory.asobistore.jp/」 / ASOBI STORE(ゲーム〈steam®コード〉) 「https://gc.asobistore.jp/」 / ASOBI STORE(電子書籍) 「https://book.asobistore.jp/」 / ASOBI STORE(音楽)DLページ 「https://music.asobistore.jp/」 / ASOBI STORE LABO 「https://lab.asobistore.jp/」 / ASOBI TICKET 「https://asobiticket2.asobistore.jp/」 / ※メンテナンス時間は前後する可能性がございます。あらかじめご了承ください。 / ご利用のお客様にはご迷惑ならびにご不便をおかけいたしますこと、お詫び申し上げます。 / 何卒ご理解賜りますようお願い申し上げます。",
    "pubDate": "Thu, 22 Oct 2026 02:41:19 +0900",
    "guid": "21f2a4589d3b9abe6ffa7f50a702f0ad191bf5c3"
-  },
-  {
-   "title": "【新着】学園アイドルマスター LIVE TOUR -標- ファイナル公演 2件受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 2件受付中",
-   "pubDate": "Tue, 20 Oct 2026 21:15:57 +0900",
-   "guid": "28e246274ff664d93cab9dab3d189e1306b382ad"
   }
  ],
  "heartbeat": "2026-12"
