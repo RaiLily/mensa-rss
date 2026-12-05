@@ -33,8 +33,8 @@
    "text": "xR LIVE REVIVAL 6件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "shiny, the first REFRAC7IONS \" Still blue \" 受付中": {
-   "text": "shiny, the first REFRAC7IONS \" Still blue \" 受付中",
+  "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中": {
+   "text": "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 3件受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \" 3件受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中",
+   "pubDate": "Sat, 05 Dec 2026 17:29:48 +0900",
+   "guid": "b8bcbae8675bd6c716cdf3c2d060a5f4d04eba71"
+  },
   {
    "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \" 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 2件受付中",
    "pubDate": "Tue, 20 Oct 2026 21:15:57 +0900",
    "guid": "28e246274ff664d93cab9dab3d189e1306b382ad"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
-   "pubDate": "Tue, 20 Oct 2026 05:44:06 +0900",
-   "guid": "3518ddff12f92df1bb0b044fe29f62af9a6836f3"
   }
  ],
  "heartbeat": "2026-12"
