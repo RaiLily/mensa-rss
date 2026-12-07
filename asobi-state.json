@@ -81,6 +81,10 @@
    "text": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
+  "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中": {
+   "text": "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
   "765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL": {
    "text": "765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL",
    "link": "https://asobiticket2.asobistore.jp/booths"
@@ -99,6 +103,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中",
+   "pubDate": "Tue, 08 Dec 2026 08:20:16 +0900",
+   "guid": "ae591891ea51ff06741bc40d2e46a1f1894083c0"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +452,6 @@
    "description": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 3件受付中",
    "pubDate": "Fri, 23 Oct 2026 14:25:45 +0900",
    "guid": "90e5bc4ea997f68a7f0f3f164b1075212149415e"
-  },
-  {
-   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
-   "pubDate": "Fri, 23 Oct 2026 14:25:45 +0900",
-   "guid": "0ea7387029e75026adc70b45d816c5290359e458"
   }
  ],
  "heartbeat": "2026-12"
