@@ -33,8 +33,8 @@
    "text": "xR LIVE REVIVAL 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中": {
-   "text": "shiny, the first REFRAC7IONS \" Still blue \" 3件受付中",
+  "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中": {
+   "text": "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中": {
@@ -103,6 +103,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \" 2件受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中",
+   "pubDate": "Thu, 10 Dec 2026 12:43:35 +0900",
+   "guid": "a47740f023938d2da5ec6d5b014405e31753cc29"
+  },
   {
    "title": "【新着】xR LIVE REVIVAL 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -445,13 +452,6 @@
    "description": "電音部 5th LIVE「5EED OF LIGHT」",
    "pubDate": "Mon, 26 Oct 2026 01:51:03 +0900",
    "guid": "b9816a25be4fbf7a42abcb6c96c278a7f1df056b"
-  },
-  {
-   "title": "【新着】ゼロキョリコネクト No.3 ～陰キャラブコメ編～ Supported by xeen",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "ゼロキョリコネクト No.3 ～陰キャラブコメ編～ Supported by xeen",
-   "pubDate": "Sat, 24 Oct 2026 20:40:05 +0900",
-   "guid": "17b8a53a866dc7fedad36fd929f9c76ee310dca0"
   }
  ],
  "heartbeat": "2026-12"
