@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "xR LIVE REVIVAL 受付中": {
-   "text": "xR LIVE REVIVAL 受付中",
+  "xR LIVE REVIVAL 2件受付中": {
+   "text": "xR LIVE REVIVAL 2件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中": {
@@ -92,9 +92,38 @@
   "©Bandai Namco Entertainment Inc.": {
    "text": "©Bandai Namco Entertainment Inc.",
    "link": "https://asobiticket2.asobistore.jp/booths"
+  },
+  "プライバシー優先設定センター": {
+   "text": "プライバシー優先設定センター",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
+  "選択内容を決定するすべて拒否する すべて許可する": {
+   "text": "選択内容を決定するすべて拒否する すべて許可する",
+   "link": "https://asobiticket2.asobistore.jp/booths"
   }
  },
  "entries": [
+  {
+   "title": "【新着】xR LIVE REVIVAL 2件受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "xR LIVE REVIVAL 2件受付中",
+   "pubDate": "Sat, 12 Dec 2026 15:11:04 +0900",
+   "guid": "79f09a3620c7556c59191981c58516fd65f1efd4"
+  },
+  {
+   "title": "【新着】プライバシー優先設定センター",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "プライバシー優先設定センター",
+   "pubDate": "Sat, 12 Dec 2026 15:11:04 +0900",
+   "guid": "b3bf94f1e9f9b8dcc0f54651b85e9499129fee13"
+  },
+  {
+   "title": "【新着】選択内容を決定するすべて拒否する すべて許可する",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "選択内容を決定するすべて拒否する すべて許可する",
+   "pubDate": "Sat, 12 Dec 2026 15:11:04 +0900",
+   "guid": "349908ebc677a0dd5427085c064642a6ba02dc13"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -423,27 +452,6 @@
    "description": "テイルズ オブ エクシリア 15th Anniversary Party 受付中",
    "pubDate": "Wed, 28 Oct 2026 15:22:03 +0900",
    "guid": "f41ddfc76119fd0de105de70eaffd7833ad8ab3b"
-  },
-  {
-   "title": "【新着】学園アイドルマスター LIVE TOUR -標- ファイナル公演 受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 受付中",
-   "pubDate": "Wed, 28 Oct 2026 15:22:03 +0900",
-   "guid": "8bbb2f3f85770f15d5d635f28cdc08e4b658c2e8"
-  },
-  {
-   "title": "【新着】テイルズ オブ エクシリア 15th Anniversary Party",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "テイルズ オブ エクシリア 15th Anniversary Party",
-   "pubDate": "Mon, 26 Oct 2026 01:51:03 +0900",
-   "guid": "c66f8e63cf0b5412af0215f8d5a9a880571a01b8"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
-   "pubDate": "Mon, 26 Oct 2026 01:51:03 +0900",
-   "guid": "c2f558b4e2826ccb48894c379139c070afe5c628"
   }
  ],
  "heartbeat": "2026-12"
