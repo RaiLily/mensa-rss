@@ -29,12 +29,12 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "xR LIVE REVIVAL 受付中": {
-   "text": "xR LIVE REVIVAL 受付中",
+  "xR LIVE REVIVAL": {
+   "text": "xR LIVE REVIVAL",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中": {
-   "text": "shiny, the first REFRAC7IONS \" Still blue \" 2件受付中",
+  "shiny, the first REFRAC7IONS \" Still blue \"": {
+   "text": "shiny, the first REFRAC7IONS \" Still blue \"",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中": {
@@ -103,6 +103,20 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】xR LIVE REVIVAL",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "xR LIVE REVIVAL",
+   "pubDate": "Sun, 13 Dec 2026 22:55:33 +0900",
+   "guid": "56557bcda85969da6ae5e9bf2be57de05909b577"
+  },
+  {
+   "title": "【新着】shiny, the first REFRAC7IONS \" Still blue \"",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "shiny, the first REFRAC7IONS \" Still blue \"",
+   "pubDate": "Sun, 13 Dec 2026 22:55:33 +0900",
+   "guid": "f1c3f034a081f533df2401565b09a50274ac779a"
+  },
   {
    "title": "【新着】xR LIVE REVIVAL 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -438,20 +452,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!",
    "pubDate": "Mon, 02 Nov 2026 01:26:33 +0900",
    "guid": "1eb3c54b797771b17308d40a4b8fd8152397d132"
-  },
-  {
-   "title": "【新着】電音部 5th LIVE「5EED OF LIGHT」 受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "電音部 5th LIVE「5EED OF LIGHT」 受付中",
-   "pubDate": "Sun, 01 Nov 2026 15:53:13 +0900",
-   "guid": "45e9f342ea34056c9fc0384dac920f14d984ed15"
-  },
-  {
-   "title": "【新着】学園アイドルマスター LIVE TOUR -標- ファイナル公演",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "学園アイドルマスター LIVE TOUR -標- ファイナル公演",
-   "pubDate": "Thu, 29 Oct 2026 05:35:47 +0900",
-   "guid": "327eac7acf78dab27fdc427864980aafc989d811"
   }
  ],
  "heartbeat": "2026-12"
