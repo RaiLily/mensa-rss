@@ -41,8 +41,8 @@
    "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中": {
-   "text": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 受付中",
+  "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE": {
+   "text": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "ATHOME xR LIVE Apple of my アイ": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
+   "pubDate": "Wed, 16 Dec 2026 08:53:26 +0900",
+   "guid": "18bd7da6b7234171501fdfa9945b6491fee299cb"
+  },
   {
    "title": "【新着】ATHOME xR LIVE Apple of my アイ",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中",
    "pubDate": "Thu, 05 Nov 2026 20:35:41 +0900",
    "guid": "50a342a1bb8d52fdfa56c2bc28333df7c2d65148"
-  },
-  {
-   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
-   "pubDate": "Wed, 04 Nov 2026 04:50:32 +0900",
-   "guid": "413e2d1326c71752f70e26c2d7c71f65001ba92c"
   }
  ],
  "heartbeat": "2026-12"
