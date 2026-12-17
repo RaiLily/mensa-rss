@@ -57,8 +57,8 @@
    "text": "THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～": {
-   "text": "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～",
+  "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中": {
+   "text": "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord-": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中",
+   "pubDate": "Thu, 17 Dec 2026 19:37:05 +0900",
+   "guid": "e9c57b3b183e6a342cc7b8758a079a74a4c96352"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 3件受付中",
    "pubDate": "Sat, 07 Nov 2026 19:42:28 +0900",
    "guid": "ab901adf088387dd0a34c7f736f6922f43c1ecb2"
-  },
-  {
-   "title": "【新着】283 Production LIVE Performance noctchill 2件受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "283 Production LIVE Performance noctchill 2件受付中",
-   "pubDate": "Sat, 07 Nov 2026 19:42:28 +0900",
-   "guid": "e5a7dd7519182f448de2a02924c74d2fec701e76"
   }
  ],
  "heartbeat": "2026-12"
