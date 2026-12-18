@@ -73,8 +73,8 @@
    "text": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN": {
-   "text": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN",
+  "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中": {
+   "text": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中",
+   "pubDate": "Fri, 18 Dec 2026 14:57:09 +0900",
+   "guid": "b392837c3640b1eb10455c4040470fdf4a6c07da"
+  },
   {
    "title": "【新着】THE IDOLM@STER SideM PRODUCER MEETING ～AJewelholIc!!!～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL",
    "pubDate": "Mon, 09 Nov 2026 04:59:13 +0900",
    "guid": "ca2949a22e680af0037021648e63c55609a781a4"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 3件受付",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 3件受付中",
-   "pubDate": "Sat, 07 Nov 2026 19:42:28 +0900",
-   "guid": "ab901adf088387dd0a34c7f736f6922f43c1ecb2"
   }
  ],
  "heartbeat": "2026-12"
