@@ -33,8 +33,8 @@
    "text": "shiny, the first REFRAC7IONS \" Still blue \"",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中": {
-   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～": {
+   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+   "pubDate": "Sun, 20 Dec 2026 00:12:34 +0900",
+   "guid": "58f511786a0591c96b159350c7a12a2fa643de13"
+  },
   {
    "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "ゼロキョリコネクト No.4 ～インディーゲーム編～ Supported by xeen 受付中",
    "pubDate": "Wed, 11 Nov 2026 16:12:34 +0900",
    "guid": "9172f3ec9a855bc8f06e5da4dc4f64e63aadc4ff"
-  },
-  {
-   "title": "【新着】xR LIVE REVIVAL",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "xR LIVE REVIVAL",
-   "pubDate": "Mon, 09 Nov 2026 04:59:13 +0900",
-   "guid": "39688af931ebf2cf03e7e237aada9f2e80c58c52"
   }
  ],
  "heartbeat": "2026-12"
