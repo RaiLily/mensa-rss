@@ -37,8 +37,8 @@
    "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～": {
-   "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
+  "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中": {
+   "text": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE": {
@@ -99,6 +99,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中",
+   "pubDate": "Sat, 19 Dec 2026 18:39:58 +0900",
+   "guid": "001140df5c89892be1eb06f20adaadf86c8c7671"
+  },
   {
    "title": "【新着】THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +448,6 @@
    "description": "xR LIVE REVIVAL",
    "pubDate": "Mon, 09 Nov 2026 04:59:13 +0900",
    "guid": "39688af931ebf2cf03e7e237aada9f2e80c58c52"
-  },
-  {
-   "title": "【新着】765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALL",
-   "pubDate": "Mon, 09 Nov 2026 04:59:13 +0900",
-   "guid": "ca2949a22e680af0037021648e63c55609a781a4"
   }
  ],
  "heartbeat": "2026-12"
