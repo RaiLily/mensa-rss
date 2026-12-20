@@ -69,6 +69,10 @@
    "text": "283 Production LIVE Performance noctchill",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
+  "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中": {
+   "text": "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
   "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中": {
    "text": "Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\" 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
@@ -99,6 +103,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中",
+   "pubDate": "Sun, 20 Dec 2026 21:54:26 +0900",
+   "guid": "8a51279768dd649eaaf4a8dbea95e95888562e0c"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -441,13 +452,6 @@
    "description": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 2件受付中",
    "pubDate": "Thu, 12 Nov 2026 20:54:14 +0900",
    "guid": "d9a356e525344e91874427bae794a95bcebb28ca"
-  },
-  {
-   "title": "【新着】ゼロキョリコネクト No.4 ～インディーゲーム編～ Supported by xeen 受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "ゼロキョリコネクト No.4 ～インディーゲーム編～ Supported by xeen 受付中",
-   "pubDate": "Wed, 11 Nov 2026 16:12:34 +0900",
-   "guid": "9172f3ec9a855bc8f06e5da4dc4f64e63aadc4ff"
   }
  ],
  "heartbeat": "2026-12"
