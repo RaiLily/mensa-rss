@@ -45,6 +45,10 @@
    "text": "ATHOME xR LIVE Apple of my アイ",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
+  "初星学園ロングHR 受付中": {
+   "text": "初星学園ロングHR 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
   "電音部 5th LIVE「5EED OF LIGHT」": {
    "text": "電音部 5th LIVE「5EED OF LIGHT」",
    "link": "https://asobiticket2.asobistore.jp/booths"
@@ -77,6 +81,10 @@
    "text": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
+  "学園アイドルマスター The 3rd Period BeComing; 受付中": {
+   "text": "学園アイドルマスター The 3rd Period BeComing; 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths"
+  },
   "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中": {
    "text": "THE IDOLM@STER MILLION LIVE! 10th ANNIVERSARY THANKS TO YOU THEATER DAYS 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
@@ -99,6 +107,20 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】初星学園ロングHR 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "初星学園ロングHR 受付中",
+   "pubDate": "Tue, 22 Dec 2026 01:18:27 +0900",
+   "guid": "64075a6657a5c7bf822bad210e7f24a1107be9ce"
+  },
+  {
+   "title": "【新着】学園アイドルマスター The 3rd Period BeComing; 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "学園アイドルマスター The 3rd Period BeComing; 受付中",
+   "pubDate": "Tue, 22 Dec 2026 01:18:27 +0900",
+   "guid": "938caef002f430cca9bf70a01a167b8b879388f8"
+  },
   {
    "title": "【新着】THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -434,20 +456,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 受付中",
    "pubDate": "Fri, 13 Nov 2026 20:37:19 +0900",
    "guid": "854aba03b62b86fa36b4166d18942b17e1e35f7d"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 4件受付",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 4件受付中",
-   "pubDate": "Thu, 12 Nov 2026 20:54:14 +0900",
-   "guid": "bf08d7b683cf9c7931e72da3731e87a3c44c35dc"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 2件受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER SideM × SHINY COLORS SPARKLE SHOWDOWN 2件受付中",
-   "pubDate": "Thu, 12 Nov 2026 20:54:14 +0900",
-   "guid": "d9a356e525344e91874427bae794a95bcebb28ca"
   }
  ],
  "heartbeat": "2026-12"
