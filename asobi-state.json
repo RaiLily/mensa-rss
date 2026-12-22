@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～": {
-   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～",
+  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中": {
+   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中": {
@@ -107,6 +107,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+   "pubDate": "Tue, 22 Dec 2026 19:50:36 +0900",
+   "guid": "d72a13dc97d1489b27c33906a716e0cfb03b82e9"
+  },
   {
    "title": "【新着】初星学園ロングHR 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -449,13 +456,6 @@
    "description": "ATHOME xR LIVE Apple of my アイ",
    "pubDate": "Mon, 16 Nov 2026 01:37:42 +0900",
    "guid": "f049725b1d60b43aa1195c34589c572fff551a57"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 受付中",
-   "pubDate": "Fri, 13 Nov 2026 20:37:19 +0900",
-   "guid": "854aba03b62b86fa36b4166d18942b17e1e35f7d"
   }
  ],
  "heartbeat": "2026-12"
