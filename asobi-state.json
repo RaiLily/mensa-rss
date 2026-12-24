@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中": {
-   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中": {
+   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中": {
@@ -49,8 +49,8 @@
    "text": "初星学園ロングHR 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "電音部 5th LIVE「5EED OF LIGHT」": {
-   "text": "電音部 5th LIVE「5EED OF LIGHT」",
+  "電音部 5th LIVE「5EED OF LIGHT」 受付中": {
+   "text": "電音部 5th LIVE「5EED OF LIGHT」 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER CINDERELLA GIRLS × MILLION LIVE! CLASH M@TCH!!": {
@@ -107,6 +107,20 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
+   "pubDate": "Thu, 24 Dec 2026 19:57:30 +0900",
+   "guid": "ee2cb9e020e47748e63083d48fe9f7a0f1f7373e"
+  },
+  {
+   "title": "【新着】電音部 5th LIVE「5EED OF LIGHT」 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "電音部 5th LIVE「5EED OF LIGHT」 受付中",
+   "pubDate": "Thu, 24 Dec 2026 19:57:30 +0900",
+   "guid": "296cabf6149bb82992052f6c46fbbd9bd6c887bf"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -442,20 +456,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 3件受付中",
    "pubDate": "Wed, 18 Nov 2026 01:30:15 +0900",
    "guid": "964a78005e433a1df5168dba5b634115ba32a008"
-  },
-  {
-   "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE",
-   "pubDate": "Mon, 16 Nov 2026 01:37:42 +0900",
-   "guid": "a40fa1df7d247b73512c7ec96657739fdfb3b8df"
-  },
-  {
-   "title": "【新着】ATHOME xR LIVE Apple of my アイ",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "ATHOME xR LIVE Apple of my アイ",
-   "pubDate": "Mon, 16 Nov 2026 01:37:42 +0900",
-   "guid": "f049725b1d60b43aa1195c34589c572fff551a57"
   }
  ],
  "heartbeat": "2026-12"
