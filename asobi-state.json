@@ -29,8 +29,8 @@
    "text": "CHANNEL ASOBI CHANNEL TOP STORE ASOBI STORE TOP グッズ ゲーム 電子書籍 CD / Blu-ray EVENT ASOBI TICKET ASOBI STAGE その他先行受付 プレミアム会員とは",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中": {
-   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 2件受付中",
+  "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中": {
+   "text": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY ORCHESTRA CONCERT ～ シンデレラの演奏会 ～ 3件受付中": {
@@ -107,6 +107,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
+   "pubDate": "Sun, 27 Dec 2026 23:01:26 +0900",
+   "guid": "3ad056f9d11d308690789e0687c69dbd057e5e28"
+  },
   {
    "title": "【新着】PROJECT IM@S vα-liv 3rdLIVE ＆ MEETING QONNECT AS ONE 2件受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -449,13 +456,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 2件受付中",
    "pubDate": "Mon, 23 Nov 2026 04:59:09 +0900",
    "guid": "5a3ba55d5638e26f275d7a3997eb5be7d1d14c7c"
-  },
-  {
-   "title": "【新着】xR LIVE REVIVAL 6件受付中",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "xR LIVE REVIVAL 6件受付中",
-   "pubDate": "Sun, 22 Nov 2026 21:00:32 +0900",
-   "guid": "26180437fbc6645650059ec4b43e643c10077441"
   }
  ],
  "heartbeat": "2026-12"
