@@ -65,8 +65,8 @@
    "text": "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord- 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "283 Production LIVE Performance noctchill": {
-   "text": "283 Production LIVE Performance noctchill",
+  "283 Production LIVE Performance noctchill 受付中": {
+   "text": "283 Production LIVE Performance noctchill 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中": {
@@ -107,6 +107,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】283 Production LIVE Performance noctchill 受付中",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "283 Production LIVE Performance noctchill 受付中",
+   "pubDate": "Tue, 29 Dec 2026 08:01:11 +0900",
+   "guid": "1cdebd519c6587164246c39c20d093f279331481"
+  },
   {
    "title": "【新着】315 Production presents F＠NTASTIC BATTLE FES ～Wanna step in～ 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -449,13 +456,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～",
    "pubDate": "Mon, 23 Nov 2026 10:59:29 +0900",
    "guid": "16744199bb6eff2260f7501c4a2859f75454cd34"
-  },
-  {
-   "title": "【新着】THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 2件受付",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 2件受付中",
-   "pubDate": "Mon, 23 Nov 2026 04:59:09 +0900",
-   "guid": "5a3ba55d5638e26f275d7a3997eb5be7d1d14c7c"
   }
  ],
  "heartbeat": "2026-12"
