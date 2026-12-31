@@ -65,8 +65,8 @@
    "text": "THE IDOLM@STER SHINY COLORS ORCHESTRA CONCERT -Radiant Chord- 受付中",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
-  "283 Production LIVE Performance noctchill 受付中": {
-   "text": "283 Production LIVE Performance noctchill 受付中",
+  "283 Production LIVE Performance noctchill": {
+   "text": "283 Production LIVE Performance noctchill",
    "link": "https://asobiticket2.asobistore.jp/booths"
   },
   "THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場 受付中": {
@@ -107,6 +107,13 @@
   }
  },
  "entries": [
+  {
+   "title": "【新着】283 Production LIVE Performance noctchill",
+   "link": "https://asobiticket2.asobistore.jp/booths",
+   "description": "283 Production LIVE Performance noctchill",
+   "pubDate": "Thu, 31 Dec 2026 16:27:09 +0900",
+   "guid": "7ee14f63af901f5ec6357e35b6dac7b80751607a"
+  },
   {
    "title": "【新着】Jupiter × TRIGGER F@NTASTIC VISIBLIVE FES \"JubilanT\"",
    "link": "https://asobiticket2.asobistore.jp/booths",
@@ -449,13 +456,6 @@
    "description": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～ for your ONE ～ 受付中",
    "pubDate": "Wed, 25 Nov 2026 18:14:29 +0900",
    "guid": "80f337e233ffbfcbb00d341c69e127e18b9fe160"
-  },
-  {
-   "title": "【新着】電音部 5th LIVE「5EED OF LIGHT」",
-   "link": "https://asobiticket2.asobistore.jp/booths",
-   "description": "電音部 5th LIVE「5EED OF LIGHT」",
-   "pubDate": "Tue, 24 Nov 2026 11:40:41 +0900",
-   "guid": "f1a14c57a80fcaa1ef3e216aff187620633b1c19"
   }
  ],
  "heartbeat": "2026-12"
